@@ -1,0 +1,79 @@
+.file-selector {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  transition: all 0.3s ease;
+}
+
+.file-selector.dragging {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.file-selector-content {
+  text-align: center;
+  color: white;
+  max-width: 800px;
+  padding: 40px;
+}
+
+.file-selector h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 18px;
+  margin-bottom: 50px;
+  opacity: 0.9;
+}
+
+.file-types {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.file-type-card {
+  background: rgba(255, 255, 255, 0.95);
+  color: #333;
+  padding: 30px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 180px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.file-type-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.file-type-card .icon {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.file-type-card h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+  color: #667eea;
+}
+
+.file-type-card p {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+.drag-text {
+  font-size: 16px;
+  opacity: 0.8;
+  margin-top: 20px;
+}

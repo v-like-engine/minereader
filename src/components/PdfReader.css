@@ -1,0 +1,48 @@
+.pdf-reader {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.pdf-content {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.pdf-content .react-pdf__Document {
+  display: flex;
+  justify-content: center;
+}
+
+.pdf-content .react-pdf__Page {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  background: white;
+}
+
+.pdf-content .react-pdf__Page canvas {
+  max-width: 100%;
+  height: auto !important;
+}
+
+.pdf-controls {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.pdf-controls button {
+  min-width: 60px;
+}
+
+.page-controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.page-controls button {
+  min-width: 40px;
+}
